@@ -1,0 +1,62 @@
+
+*{
+     
+     font-family: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Poppins", sans-serif;  
+}
+
+.logo{
+    font-family: "Pacifico", cursive; 
+  
+}
+a:hover{
+ color: #249E94;
+}
+
+button{
+    animation:slideIn 2s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.social-link a{
+  display: inline-block;
+  animation: move 2s ease-in-out forwards;
+
+  
+}
+
+@keyframes move {
+ from{
+    opacity: 0;
+    transform: translateY(40px);
+ } 
+ to{
+     opacity: 1;
+    transform: translateY(0px);
+ }
+}
+
+
+.box{
+  transition:0.3s ;
+}
+.box:hover{
+  transform:scale(1.5);
+}
